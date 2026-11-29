@@ -4,7 +4,7 @@
 - 🌱 I'm currently learning **Cloud Architecture, DevOps, and Generative AI**
 - 💬 Ask me about **AWS, Azure, GCP, Python, Java, React, Node.js, MySQL**
 - 📫 How to reach me **nabhay858@gmail.com**
-- ⚡ Fun fact **I love building practical POCs and exploring emerging tech**
+- ⚡ Fun fact **I love designing cloud architectures that are automated, scalable, and secure by default**
 
 ### Languages and Tools:
 
