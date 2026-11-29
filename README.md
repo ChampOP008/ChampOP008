@@ -20,6 +20,15 @@ I have 1 year of industry experience as a Cloud Analyst and a strong interest in
 
 ---
 
+### 🏆 Certifications & Verified Badges
+- **Credly Profile:** [![Credly](https://img.shields.io/badge/Credly-Verified%20Badges-FF6B00?style=flat&logo=credly&logoColor=white)](https://www.credly.com/users/abhay-naik.ce8ea9d6/badges/credly)
+- **PwC** – Cyber Security Consulting Job Simulation (Forage, 2026)
+- **Datacom** – Cyber Security Operations Job Simulation (Forage, 2026)
+- **Mastercard** – Cybersecurity Job Simulation (Forage, 2026)
+
+---
+
 ### 📫 Connect With Me
-- **LinkedIn:** [Abhay Naik](https://www.linkedin.com/in/abhay-naik-33) 
+- **LinkedIn:** [Abhay Naik](https://www.linkedin.com/in/abhay-naik-33)
+- **Credly:** [Verified Badges](https://www.credly.com/users/abhay-naik.ce8ea9d6/badges/credly)
 - **Email:** nabhay858@gmail.com
