@@ -49,3 +49,12 @@
     <img src="https://img.shields.io/badge/CREDLY-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
   </a>
 </p>
+
+---
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-00C853?style=for-the-badge" alt="Status" />
+  <img src="https://img.shields.io/badge/Mindset-Always%20Learning%20%26%20Building-FF4081?style=for-the-badge" alt="Mindset" />
+</p>
+
+<h3 align="center">✨ Thanks for stopping by! Let's connect and build something impactful. 🚀</h3>
