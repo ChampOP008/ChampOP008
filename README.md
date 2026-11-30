@@ -48,6 +48,7 @@
 | 🛡️ **API Sentinel** | Cybersecurity &amp; AppSec | HAR Discovery, Live CORS Probe, JWT Inspector | [ChampOP008/api-sentinel](https://github.com/ChampOP008/api-sentinel) |
 | ☁️ **CloudPulse AWS** | AWS Cloud FinOps &amp; IAM | Cost Estimator, Diagnostics, SG/IAM Auditor | [ChampOP008/cloudpulse-aws](https://github.com/ChampOP008/cloudpulse-aws) |
 | 🧠 **NeuraScan ML** | AI / ML Studio | Logistic, Linear GD, K-Means, Live Inference | [ChampOP008/neurascan-ml](https://github.com/ChampOP008/neurascan-ml) |
+| 🎬 **Movie Management System** | Full-Stack Cinema Booking | PHP 8.2, PostgreSQL, Seat Map, Admin Panel, Docker | [ChampOP008/movie-management-system](https://github.com/ChampOP008/movie-management-system) |
 
 ---
 
