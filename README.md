@@ -16,14 +16,17 @@
 <h3 align="center">AWS Certified Solutions Architect · AI Practitioner · MCA Candidate · Full-Stack &amp; Flutter Developer</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhay-naik-33" target="_blank">
+  <a href="https://abhay-naik-portfolio.netlify.app" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Live_Site-10B981?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/abhay-naik-33a544283/" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.credly.com/users/abhay-naik.ce8ea9d6/badges/credly" target="_blank">
     <img src="https://img.shields.io/badge/CREDLY-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" />
   </a>
   <a href="mailto:nabhay858@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-nabhay858%40gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-nabhay858%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
