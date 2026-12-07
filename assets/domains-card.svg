@@ -1,0 +1,52 @@
+<svg width="720" height="190" viewBox="0 0 720 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dBg" x1="0" y1="0" x2="720" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070d14" />
+      <stop offset="50%" stop-color="#0a131c" />
+      <stop offset="100%" stop-color="#061611" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="718" height="188" rx="14" fill="url(#dBg)" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="24" y1="48" x2="696" y2="48" stroke="#1e293b" stroke-width="1" />
+  <rect x="24" y="47" width="180" height="2" fill="url(#accentLine)" />
+
+  <text x="24" y="33" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="1">
+    // ENGINEERING COMMAND CENTER · 6 CORE DOMAINS
+  </text>
+  <rect x="574" y="16" width="122" height="22" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1" />
+  <text x="635" y="31" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">
+    9 LIVE APPS
+  </text>
+
+  <!-- Row 1 cards -->
+  <rect x="24" y="64" width="214" height="50" rx="8" fill="#0f172a" stroke="#10b981" stroke-opacity="0.4" />
+  <text x="36" y="84" fill="#34d399" font-family="ui-monospace, monospace" font-size="11" font-weight="700">01 · AWS CLOUD &amp; FINOPS</text>
+  <text x="36" y="102" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">EC2 · RDS · S3 · IAM · Azure · GCP</text>
+
+  <rect x="253" y="64" width="214" height="50" rx="8" fill="#0f172a" stroke="#f43f5e" stroke-opacity="0.4" />
+  <text x="265" y="84" fill="#fb7185" font-family="ui-monospace, monospace" font-size="11" font-weight="700">02 · DEFENSIVE SECOPS</text>
+  <text x="265" y="102" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">SIEM · auth.log · MITRE ATT&amp;CK</text>
+
+  <rect x="482" y="64" width="214" height="50" rx="8" fill="#0f172a" stroke="#14b8a6" stroke-opacity="0.4" />
+  <text x="494" y="84" fill="#2dd4bf" font-family="ui-monospace, monospace" font-size="11" font-weight="700">03 · APPSEC &amp; OWASP</text>
+  <text x="494" y="102" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">OWASP Top 10 · JWT · HAR · Entropy</text>
+
+  <!-- Row 2 cards -->
+  <rect x="24" y="124" width="214" height="50" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.4" />
+  <text x="36" y="144" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="11" font-weight="700">04 · NETWORK &amp; PCAP</text>
+  <text x="36" y="162" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Wireshark · Python PCAP · Linux</text>
+
+  <rect x="253" y="124" width="214" height="50" rx="8" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.4" />
+  <text x="265" y="144" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="11" font-weight="700">05 · FULL-STACK &amp; APPS</text>
+  <text x="265" y="162" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">React · TS · Java Spring · Flutter</text>
+
+  <rect x="482" y="124" width="214" height="50" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-opacity="0.4" />
+  <text x="494" y="144" fill="#fcd34d" font-family="ui-monospace, monospace" font-size="11" font-weight="700">06 · AI / ML &amp; DEVOPS</text>
+  <text x="494" y="162" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">PhishGuard · NeuraScan · Docker CI</text>
+</svg>
