@@ -51,6 +51,7 @@
 | Project | Domain | Stack | Repository | Live Demo |
 | :--- | :--- | :--- | :--- | :--- |
 | ⚡ **Interactive Portfolio** | Command Center · Terminal · 12-Slide Deck | React 19, Vite, Tailwind v4, Framer Motion | [abhay-portfolio](https://github.com/ChampOP008/abhay-portfolio) | [Live Site ↗](https://abhay-naik-portfolio.netlify.app) |
+| 🚨 **MINI SOC (SIEM & SOAR)** | Live Telemetry · Threat Map · NIST Playbooks | Node.js 22, SSE, Sigma Rules, Leaflet, PowerShell | [mini-soc-web](https://github.com/ChampOP008/mini-soc-web) | [Live App ↗](https://mini-soc-web.onrender.com) |
 | 🛡️ **CyberGuard SOC** | 5-in-1 Enterprise Threat Intelligence Suite | Entropy, PCAP, ML Phishing, OWASP, SIEM | [cyberguard-soc](https://github.com/ChampOP008/cyberguard-soc) | [Live App ↗](https://cyberguard-soc-abhay.netlify.app) |
 | ☁️ **CloudPulse AWS** | AWS FinOps Cost &amp; IAM/SG Auditor | EC2/RDS/S3 Modeling, IAM JSON Guard, React | [cloudpulse-aws](https://github.com/ChampOP008/cloudpulse-aws) | [Live App ↗](https://cloudpulse-aws-abhay.netlify.app) |
 | 🚨 **Sentinel SIEM / IDS** | Log Correlator &amp; MITRE ATT&amp;CK Engine | Python CLI, TypeScript UI, CEF/UFW, Docker | [sentinel-siem-ids](https://github.com/ChampOP008/sentinel-siem-ids) | [Live App ↗](https://sentinel-siem-abhay.netlify.app) |
