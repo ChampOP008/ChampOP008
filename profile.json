@@ -1,0 +1,88 @@
+{
+  "username": "ChampOP008",
+  "name": "Abhay Naik",
+  "accent": "#d7ff3c",
+  "roles": [
+    "AWS Solutions Architect",
+    "Cloud & SecOps Engineer",
+    "MCA Candidate"
+  ],
+  "chips": [
+    "@ChampOP008",
+    "open to opportunities"
+  ],
+  "headlines": [
+    "Cloud & SecOps engineer building in public.",
+    "AWS Solutions Architect & AI Practitioner.",
+    "16 Credly badges across AWS & Fortinet."
+  ],
+  "about": "Former Cloud Analyst at SM Networks & Solutions (1 yr) now pursuing an MCA at VIVA Institute of Technology. I build AWS cloud automation, SIEM/SOC detection tools, and full-stack security platforms.",
+  "now": "building Terraform & Kubernetes DevSecOps pipelines and Python SIEM tooling.",
+  "links": [
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "Live Portfolio",
+      "url": "https://abhay-naik-portfolio.netlify.app"
+    },
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/abhay-naik-33a544283",
+      "url": "https://www.linkedin.com/in/abhay-naik-33a544283/"
+    },
+    {
+      "kind": "guides",
+      "label": "Credly",
+      "handle": "16 verified badges",
+      "url": "https://www.credly.com/users/abhay-naik.ce8ea9d6/badges/credly"
+    },
+    {
+      "kind": "guides",
+      "label": "Resume",
+      "handle": "1-page PDF",
+      "url": "https://abhay-naik-portfolio.netlify.app/Abhay_Dinesh_Naik_Resume.pdf"
+    }
+  ],
+  "work_subtitle": "featured cloud & secops projects",
+  "projects": [
+    {
+      "repo": "abhay-portfolio",
+      "description": "Interactive AWS, Full-Stack & SecOps portfolio with 12-project showcase and live sync.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "mini-soc-web",
+      "description": "Real-time Node.js SIEM & Mini SOC with SSE telemetry, Sigma rules, and NIST playbooks.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "cyberguard-soc",
+      "description": "5-in-1 SOC suite unifying password, packet, phishing, OWASP, and SIEM tools.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "netpulse-packet-analyzer",
+      "description": "Pure-Python libpcap binary parser & network anomaly analyzer with hex inspector UI.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    }
+  ],
+  "tools": [
+    "aws",
+    "linux",
+    "py",
+    "ts",
+    "js",
+    "java",
+    "spring",
+    "react",
+    "nodejs",
+    "postgres",
+    "docker",
+    "git"
+  ]
+}
