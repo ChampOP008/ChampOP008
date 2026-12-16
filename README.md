@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://abhay-naik-portfolio.netlify.app"><img src="assets/link-1.svg" width="166" alt="Portfolio Live Portfolio"></a>
-  <a href="https://www.linkedin.com/in/abhay-naik-33a544283/"><img src="assets/link-2.svg" width="166" alt="LinkedIn in/abhay-naik-33a544283"></a>
-  <a href="https://www.credly.com/users/abhay-naik.ce8ea9d6/badges/credly"><img src="assets/link-3.svg" width="166" alt="Credly 16 verified badges"></a>
-  <a href="https://abhay-naik-portfolio.netlify.app/Abhay_Dinesh_Naik_Resume.pdf"><img src="assets/link-4.svg" width="166" alt="Resume 1-page PDF"></a>
+  <a href="https://abhay-naik-portfolio.netlify.app"><img src="assets/link-1.svg" width="24%" alt="Portfolio Live Portfolio"></a>
+  <a href="https://www.linkedin.com/in/abhay-naik-33a544283/"><img src="assets/link-2.svg" width="24%" alt="LinkedIn in/abhay-naik-33a544283"></a>
+  <a href="https://www.credly.com/users/abhay-naik.ce8ea9d6/badges/credly"><img src="assets/link-3.svg" width="24%" alt="Credly 16 verified badges"></a>
+  <a href="https://abhay-naik-portfolio.netlify.app/Abhay_Dinesh_Naik_Resume.pdf"><img src="assets/link-4.svg" width="24%" alt="Resume 1-page PDF"></a>
 </p>
 
 <p align="center">
@@ -18,10 +18,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ChampOP008/abhay-portfolio"><img src="assets/project-1.svg" width="338" alt="abhay-portfolio: Interactive AWS, Full-Stack &amp; SecOps portfolio with 12-project showcase and live sync."></a>
-  <a href="https://github.com/ChampOP008/mini-soc-web"><img src="assets/project-2.svg" width="338" alt="mini-soc-web: Real-time Node.js SIEM &amp; Mini SOC with SSE telemetry, Sigma rules, and NIST playbooks."></a>
-  <a href="https://github.com/ChampOP008/cyberguard-soc"><img src="assets/project-3.svg" width="338" alt="cyberguard-soc: 5-in-1 SOC suite unifying password, packet, phishing, OWASP, and SIEM tools."></a>
-  <a href="https://github.com/ChampOP008/netpulse-packet-analyzer"><img src="assets/project-4.svg" width="338" alt="netpulse-packet-analyzer: Pure-Python libpcap binary parser &amp; network anomaly analyzer with hex inspector UI."></a>
+  <a href="https://github.com/ChampOP008/abhay-portfolio"><img src="assets/project-1.svg" width="49%" alt="abhay-portfolio: Interactive AWS, Full-Stack &amp; SecOps portfolio with 12-project showcase and live sync."></a>
+  <a href="https://github.com/ChampOP008/mini-soc-web"><img src="assets/project-2.svg" width="49%" alt="mini-soc-web: Real-time Node.js SIEM &amp; Mini SOC with SSE telemetry, Sigma rules, and NIST playbooks."></a>
+  <a href="https://github.com/ChampOP008/cyberguard-soc"><img src="assets/project-3.svg" width="49%" alt="cyberguard-soc: 5-in-1 SOC suite unifying password, packet, phishing, OWASP, and SIEM tools."></a>
+  <a href="https://github.com/ChampOP008/netpulse-packet-analyzer"><img src="assets/project-4.svg" width="49%" alt="netpulse-packet-analyzer: Pure-Python libpcap binary parser &amp; network anomaly analyzer with hex inspector UI."></a>
 </p>
 
 <p align="center">
